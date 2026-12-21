@@ -1,0 +1,28 @@
+{
+  "name": "rpg-matyagin",
+  "private": true,
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest --runInBand --coverage"
+  },
+  "devDependencies": {
+    "jest": "29.7.0"
+  },
+  "jest": {
+    "collectCoverageFrom": [
+      "src/weapons.js",
+      "src/players.js",
+      "src/battle.js",
+      "src/index.js"
+    ],
+    "coverageReporters": [
+      "text"
+    ],
+    "coverageThreshold": {
+      "global": {
+        "lines": 70
+      }
+    }
+  },
+  "main": "src/index.js"
+}
